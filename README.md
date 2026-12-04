@@ -36,17 +36,16 @@ FileRunner is a file browser for Windows 10 and 11 in the dark \*Runner style: a
 
 ## Download
 
-**Latest version: v0.19** (Nov 28, 2026)
+**Latest version: v0.20** (Dec 4, 2026)
 
-- [FileRunner_v0.19_no-install.zip](https://github.com/codenomics/FileRunner/releases/download/v0.19/FileRunner_v0.19_no-install.zip) - 106 KB
-- [FileRunner_v0.19_Setup.exe](https://github.com/codenomics/FileRunner/releases/download/v0.19/FileRunner_v0.19_Setup.exe) - 143 KB
-- [FileRunner_v0.19_source.zip](https://github.com/codenomics/FileRunner/releases/download/v0.19/FileRunner_v0.19_source.zip) - 94 KB
+- [FileRunner_v0.20_no-install.zip](https://github.com/codenomics/FileRunner/releases/download/v0.20/FileRunner_v0.20_no-install.zip) - 108 KB
+- [FileRunner_v0.20_Setup.exe](https://github.com/codenomics/FileRunner/releases/download/v0.20/FileRunner_v0.20_Setup.exe) - 143 KB
+- [FileRunner_v0.20_source.zip](https://github.com/codenomics/FileRunner/releases/download/v0.20/FileRunner_v0.20_source.zip) - 95 KB
 
-What's new in v0.19:
+What's new in v0.20:
 
-- New: drag a box over files to select several at once (start on empty space; hold Ctrl to add to the selection)
-- Removed the built-in picture viewer: pictures open in their usual app again
-- Pictures opened from FileRunner now let Windows Photos go to the next / previous picture in the folder
+- Quick animations: the list glides in when you switch tabs or open a folder, and a file's row gives a little press when you open it (Settings > Look and theme, on by default)
+- New setting: show file sizes in KB, MB, GB and TB instead of all in KB
 
 Older versions are on the [Releases page](https://github.com/codenomics/FileRunner/releases).
 
